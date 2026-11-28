@@ -1,11 +1,12 @@
 * {
     margin: 0;
     padding: 0;
-    /* background-color: rgb(48, 46, 46);
-    color: antiquewhite; */
+    
+    color: antiquewhite; 
 }
 
 body {
+    background: linear-gradient(90deg, #7F0012, #1B0A07);
     text-align: center;
 }
 
@@ -16,8 +17,9 @@ p {
 
 
 nav {
+    /* background: linear-gradient(90deg, #0C0C0C, #0F971C); */
     
-    border: darkred solid 5px;
+    border: solid 2px rgb(139, 68, 0);
     margin: 0 auto 1rem;
     line-height: 6rem;
     font-size: 2rem;
@@ -28,7 +30,7 @@ nav {
 }
 
 h2 {
-    background-color: rgb(25, 11, 37);
+  background: linear-gradient(90deg, #010101, #E95D3C);
     border-radius: 2rem 2rem 0 0;
     color: white;
 }
@@ -45,7 +47,7 @@ li a:visited, p a:visited {
 } 
 
 li a:hover, p a:hover {
-    background-color: rgb(124, 106, 27);
+   background: linear-gradient(90deg, #010101, #E95D3C);
     color: white;
 }
 
