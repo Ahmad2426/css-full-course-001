@@ -1,0 +1,40 @@
+body {
+    font-size: 1.5rem;
+}
+
+.columns {
+   /*  column-count: 3;
+    column-width: 250px;
+    background-color: lightblue;
+ */
+    columns: 3 250px;
+    column-rule: solid 2px red;
+    column-gap: 80px;
+
+}
+
+.columns h2{
+    margin-top: 0;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    break-inside: avoid;
+    
+}
+
+p:hover {
+    background-color: lightblue;
+}
+
+.columns .split{
+    margin-top: 2rem;
+    font-size: 4rem;
+    text-align: center;
+    color: red;
+    column-span: all;
+    background-color: black;
+}
+
+.nowrap{
+    white-space: nowrap;
+}
