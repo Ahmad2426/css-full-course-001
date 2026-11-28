@@ -1,0 +1,40 @@
+body {
+    font-size: 1.5rem;
+}
+
+.block {
+    background-color: lightgray;
+    width: 10vw;
+    height: 30vw;
+    padding: 1rem;
+}
+
+.left {
+    float: left;
+    margin-right: 10px;
+}
+.right {
+    float: right;
+    margin-right: 10px;
+}
+
+section {
+    background-color: rgb(160, 105, 33);
+    border: solid black 2px;
+    /* display: flow-root; */
+}
+
+.end {
+    background-color: rgb(158, 56, 56);
+    width: 10vw;
+    height: 30vw;
+    padding: 1rem;
+    float: right;
+    margin-right: 10px;
+}
+
+.flowroot {
+    background-color: rgb(160, 105, 33);
+    border: solid black 2px;
+    display: flow-root;
+}
