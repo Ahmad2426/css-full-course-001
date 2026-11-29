@@ -1,0 +1,145 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-size: 2rem;
+    min-height: 200vh;
+}
+
+.outer-container {
+    border: solid 3px red;
+    width: 75vw;
+    height: 85vh;
+    margin: 40px auto;
+    position: relative;
+
+}
+
+.inner-container {
+    border: 2px solid purple;
+    width: 40vw;
+    height: 50vh;
+    margin: 200px auto;
+    /* position: relative; */
+}
+
+.box {
+    width: 150px;
+    height: 150px;
+    padding: 1rem;
+}
+ 
+
+.absolute {
+    background-color: blue;
+    color: white;
+    position: absolute;
+    top: 0px;
+    left: 0;
+    /* left: -1000px; */
+    /* z-index: 1; */
+    
+ }
+
+ .relative {
+    background-color: red;
+    color: white;
+    position: relative;
+    top: 200px;
+    left: 300px;
+ }
+
+
+.fixed {
+    background-color: black;
+    color: wheat;
+    position: fixed;
+    top: 100px;
+}
+
+.sticky{
+    background-color: purple;
+    color: white;
+    position: sticky;
+    top: 0;
+}
+
+
+/* style of index2.html */
+
+/*  Remember, how to make things disappear! */
+
+/*//////////////////////////*/
+
+/* html { scroll-behavior: smooth; } */
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+  height: 100vh;
+}
+
+.blue { background-color: #00f;}
+.red { background-color: #f00;}
+.green { background-color: green;}
+
+header, footer {
+  color: #fff;
+  text-align: center;
+  height: 100px;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    font-size: 5rem;
+
+}
+
+footer {
+    background-color: black;
+    position: sticky;
+    bottom: 0;
+    width: 100%;
+    font-size: 3rem;
+    
+}
+
+footer a{
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    background-color: white;
+    color: black;
+}
+footer a:visited {
+    color: red;
+}
+
+.social {
+  background-color: rgb(20, 22, 31);
+  width: 80px;
+  height: 80px;
+  border-radius: 40px;
+  color: #fff;
+  font-size: 1.3rem;
+  padding: 1rem;
+  position: fixed;
+  bottom: 13%;
+  right: 0;
+  z-index: 1;
+}
+
+.social:hover {
+    background-color: #f00;
+}
