@@ -1,0 +1,180 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 1.5rem;
+  font-family: 'Nunito', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-flow: column nowrap;
+  background-color: black;
+}
+
+main {
+  flex-grow: 1;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+div {
+  width: 200px;
+  height: 200px;
+  border: 1px solid #000;
+  display: grid;
+  place-content: center;
+}
+
+div:first-child {
+    background-color: darkblue;
+    /* transform: translateX(-50%); */
+    /* transform: rotateX(180deg); */
+    /* transform: scaleX(120%); */
+    /* transform: skewX(-10deg); */
+}
+div:nth-child(2) {
+    background-color: rgb(80, 17, 41);
+    /* transform: translateY(-2rem); */
+    /* transform: rotateY(180deg); */
+    /* transform: scaleY(120%); */
+    /* transform: skewY(10deg); */
+}
+div:nth-child(3) {
+    background-color: rgb(104, 89, 25);
+    /* transform: translate(100%, -5rem); */
+    /* transform: rotate(78deg); */
+    /* transform: scale(50%, 50%); */
+    /* transform: skew(-10deg, -10deg); */
+    
+}
+
+div:last-child:hover {
+    background-color: red;
+    transition-property: background-color, transform;
+    transition-duration: 2s, 1s;
+    transition-delay: 0.2s;
+    /* transform: rotate(360deg); */
+    /* transform: translate(50%, 50%); */
+}
+
+div:nth-child(1):hover{
+  
+  background-color: red;
+  transition-property: background-color, transform;
+  transition-duration: 3s, 6s;
+}
+
+.animate1{
+    animation-name: slide;
+    animation-duration: 10s;
+    animation-timing-function: ease-in-out;
+    animation-delay: 1s;
+    animation-iteration-count: 100;
+    animation-direction: alternate; 
+
+}
+
+.animate2 {
+  animation-name: slidedown;
+  animation-duration: 10s;
+  animation-timing-function: linear;
+  animation-delay: 1s;
+  animation-iteration-count: 6;
+}
+
+
+@keyframes slide {
+  0% {
+    border-radius: 20%;
+    transform: translateY(0);
+    background-color: green;
+  }
+
+  30% { 
+    border-radius: 50%;
+    transform: translateY(300px) rotate(180deg);
+    background-color: rgba(255, 0, 0, 0.356);
+  }
+  
+
+  50%{
+    border-radius: 20%;
+    transform: translateX(-300px) rotate(-180deg);
+    background-color: rgba(182, 17, 168, 0.541);
+  }
+  70%{
+    border-radius: 50%;
+    transform: translateY(-300px) rotate(180deg);
+    background-color: rgba(55, 52, 207, 0.473);
+  }
+
+  85% { 
+    border-radius: 20%;
+    transform: translateX(300px) rotate(-180deg);
+    background-color: rgba(221, 202, 26, 0.356);
+  }
+
+  100%{ 
+    border-radius: 50%;
+    transform: translateY(300px) rotate(180deg);
+    background-color: rgba(247, 246, 246, 0.452);
+  }
+} 
+
+
+
+@keyframes slidedown{
+    0% {
+      border-radius: 20%;
+        transform: translateX(0);
+    }
+    33% {
+      border-radius: 20%;
+    transform: translateX(300px) rotate(180deg);
+  }
+
+  66% {
+    border-radius: 20%;
+    transform: translateX(-300px) rotate(-180deg);
+  }
+
+  100% {
+    
+    transform: translateX(0);
+    background-color: rebeccapurple;
+  }
+    
+}  
+
+
+
+
+
+/* @keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+
+  33% {
+    transform: translateX(300px) rotate(180deg);
+  }
+
+  66% {
+    transform: translateX(-300px) rotate(-180deg);
+  }
+
+  100% {
+    transform: translateX(0);
+    background-color: rebeccapurple;
+  }
+} */

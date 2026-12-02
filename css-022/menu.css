@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --HEADER-BGCOLOR: #333;
+    --HEADER-COLOR: whitesmoke;
+}
+
+html {
+    font-size: 1.5rem;
+    font-family: 'Nunito', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-flow: column nowrap;
+    background-color: darkblue;
+}
+
+
+header {
+    background-color: var(--HEADER-BGCOLOR);
+    color: var(--HEADER-COLOR);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-title-line{
+    padding: 0.3rem 0.5rem;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.menu-button {
+    color: whitesmoke;
+    background: transparent;
+    border: none;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.menu-icon, 
+.menu-icon::before, 
+.menu-icon::after {
+    content: "";
+    position: absolute;
+    width: 40px;
+    height: 5px;
+    
+    background-color: var(--HEADER-COLOR);
+    border-radius: 10px;
+    transition: all 0.5s;
+}
+
+.menu-icon::before{
+    transform: translateY(-12px);
+}
+
+.menu-icon::after{
+    transform: translateY(12px);
+}
+
+/* HAMBURGER TO X */
+
+header:hover .menu-icon, 
+header:focus-within .menu-icon {
+    background-color: transparent;
+}
+
+header:hover .menu-icon::before,
+header:focus-within .menu-icon::before {
+    transform: rotate(45deg);
+}
+
+header:hover .menu-icon::after,
+header:focus-within .menu-icon::after {
+    transform: rotate(-45deg);
+}
+
+nav {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 20vw;
+    display: none;
+    background-color: var(--HEADER-BGCOLOR);
+
+    transform-origin: top center;
+    animation: showMenu 0.5s ease-in-out forwards;
+}
+/* nav ul li a{
+    color: var(--HEADER-COLOR);
+    text-decoration: none;
+} */
+
+header:hover nav,
+header:focus-within nav {
+    display: flex;
+    width: 20vw;
+}
+
+nav ul {
+    list-style: none;
+    width: 100%;
+}
+
+nav li {
+     width: 100%;
+    padding: 0.5rem;
+    border-top: 1px solid var(--HEADER-COLOR);
+}
+
+nav a {
+    
+    display: block;
+    width: 100%;
+    margin: auto;
+    text-align: center;
+    color: var(--HEADER-COLOR);
+    font-weight: bold;
+    text-decoration: none;
+    transition: transform 0.1s;
+}
+
+
+nav a:hover,
+nav a:focus {
+    transform: scale(1.2);
+}
+
+
+@keyframes showMenu {
+    from {
+        transform: scaleY(0);
+    }
+
+    to {
+        transform: scaleY(1);
+    }
+}
