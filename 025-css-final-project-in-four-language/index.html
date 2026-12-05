@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="پورتفولیوی شخصی چهارزبانه و چندتمه فقط با HTML5 و CSS3 خالص.">
+  <title>Portfolio | پورتفولیو</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <!-- رادیوباتن‌های انتخاب زبان (فقط CSS) -->
+  <input type="radio" name="lang" id="lang-fa" class="sr-only" checked>
+  <input type="radio" name="lang" id="lang-en" class="sr-only">
+  <input type="radio" name="lang" id="lang-de" class="sr-only">
+  <input type="radio" name="lang" id="lang-ar" class="sr-only">
+
+  <!-- رادیوباتن‌های انتخاب ۵ تم (فقط CSS) -->
+  <input type="radio" name="theme" id="theme-dark" class="sr-only" checked>
+  <input type="radio" name="theme" id="theme-light" class="sr-only">
+  <input type="radio" name="theme" id="theme-purple" class="sr-only">
+  <input type="radio" name="theme" id="theme-crimson" class="sr-only">
+  <input type="radio" name="theme" id="theme-aubergine" class="sr-only">
+
+  <div class="page-wrapper">
+    <!-- هدر چسبنده -->
+    <header class="site-header">
+      <div class="site-header__bar">
+        <a href="#top" class="brand" aria-label="Home">
+          <span class="brand__badge">RF</span>
+          <span class="brand__name">
+            <span class="t-fa">پورتفولیو</span>
+            <span class="t-en">Portfolio</span>
+            <span class="t-de">Portfolio</span>
+            <span class="t-ar">ملف الأعمال</span>
+          </span>
+        </a>
+
+        <!-- ناوبری و همبرگری موبایل -->
+        <nav class="nav" aria-label="Main Navigation">
+          <button type="button" class="nav__toggle" aria-label="Menu">
+            <span class="nav__hamburger"></span>
+          </button>
+
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="#hero" class="nav__link nav__link--active">
+                <span class="t-fa">خانه</span>
+                <span class="t-en">Home</span>
+                <span class="t-de">Start</span>
+                <span class="t-ar">الرئيسية</span>
+              </a>
+            </li>
+            <li class="nav__item">
+              <a href="#about" class="nav__link">
+                <span class="t-fa">درباره من</span>
+                <span class="t-en">About</span>
+                <span class="t-de">Über mich</span>
+                <span class="t-ar">عني</span>
+              </a>
+            </li>
+            <li class="nav__item">
+              <a href="#skills" class="nav__link">
+                <span class="t-fa">مهارت‌ها</span>
+                <span class="t-en">Skills</span>
+                <span class="t-de">Skills</span>
+                <span class="t-ar">المهارات</span>
+              </a>
+            </li>
+            <li class="nav__item">
+              <a href="#projects" class="nav__link">
+                <span class="t-fa">نمونه‌کارها</span>
+                <span class="t-en">Projects</span>
+                <span class="t-de">Projekte</span>
+                <span class="t-ar">الأعمال</span>
+              </a>
+            </li>
+            <li class="nav__item">
+              <a href="#contact" class="nav__link">
+                <span class="t-fa">تماس</span>
+                <span class="t-en">Contact</span>
+                <span class="t-de">Kontakt</span>
+                <span class="t-ar">تواصل</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- کنترل زبان و تم -->
+        <div class="header-controls">
+          <div class="lang-bar" role="group" aria-label="Language">
+            <label for="lang-fa" class="lang-bar__btn lang-bar__btn--fa">FA</label>
+            <label for="lang-en" class="lang-bar__btn lang-bar__btn--en">EN</label>
+            <label for="lang-de" class="lang-bar__btn lang-bar__btn--de">DE</label>
+            <label for="lang-ar" class="lang-bar__btn lang-bar__btn--ar">AR</label>
+          </div>
+
+          <div class="theme-bar" role="group" aria-label="Theme">
+            <label for="theme-dark" class="theme-bar__dot theme-bar__dot--dark" title="Dark"></label>
+            <label for="theme-light" class="theme-bar__dot theme-bar__dot--light" title="Light"></label>
+            <label for="theme-purple" class="theme-bar__dot theme-bar__dot--purple" title="Purple"></label>
+            <label for="theme-crimson" class="theme-bar__dot theme-bar__dot--crimson" title="Crimson"></label>
+            <label for="theme-aubergine" class="theme-bar__dot theme-bar__dot--aubergine" title="Aubergine"></label>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <!-- بخش معرفی (Hero) -->
+      <section id="hero" class="hero">
+        <div class="hero__content">
+          <span class="tag tag--accent">
+            <span class="t-fa">پروژه نهایی HTML &amp; CSS</span>
+            <span class="t-en">HTML &amp; CSS Final Project</span>
+            <span class="t-de">HTML &amp; CSS Abschlussprojekt</span>
+            <span class="t-ar">مشروع HTML &amp; CSS النهائي</span>
+          </span>
+
+          <h1 class="hero__title">
+            <span class="t-fa">طراحی رابط‌های مدرن و چشم‌نواز</span>
+            <span class="t-en">Modern &amp; Eye-Catching Web UI</span>
+            <span class="t-de">Modernes &amp; Beeindruckendes Web-UI</span>
+            <span class="t-ar">تصميم واجهات عصرية وجذابة</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            <span class="t-fa">ساخته‌شده با کد تمیز CSS، چیدمان واکنش‌گرا، انیمیشن‌های نرم و ترکیب رنگ‌های متنوع.</span>
+            <span class="t-en">Built with clean CSS, responsive layouts, smooth animations, and rich color themes.</span>
+            <span class="t-de">Erstellt mit sauberem CSS, responsivem Layout, sanften Animationen und Farbthemen.</span>
+            <span class="t-ar">مصمم بـ CSS نظيف وتخطيط متجاوب وحركات سلسة وألوان متنوعة.</span>
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">
+              <span class="t-fa">مشاهده نمونه‌کارها</span>
+              <span class="t-en">View Projects</span>
+              <span class="t-de">Projekte ansehen</span>
+              <span class="t-ar">عرض الأعمال</span>
+            </a>
+            <a href="#contact" class="btn btn--outline btn--skew">
+              <span class="t-fa">تماس با من</span>
+              <span class="t-en">Contact Me</span>
+              <span class="t-de">Kontakt</span>
+              <span class="t-ar">تواصل معي</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero__media">
+          <div class="avatar-frame">
+            <img src="images/faceless-profile-loading.jpg" alt="Avatar" class="avatar-frame__img">
+          </div>
+          <figcaption class="hero__caption">
+            <span class="t-fa">آماده برای پروژه‌های خلاقانه</span>
+            <span class="t-en">Ready for creative projects</span>
+            <span class="t-de">Bereit für kreative Projekte</span>
+            <span class="t-ar">مستعد للمشاريع الإبداعية</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- بخش درباره من -->
+      <section id="about" class="section about">
+        <h2 class="section__title">
+          <span class="t-fa">درباره من</span>
+          <span class="t-en">About Me</span>
+          <span class="t-de">Über mich</span>
+          <span class="t-ar">نبذة عني</span>
+        </h2>
+
+        <div class="about__grid">
+          <article class="about__bio">
+            <p class="about__text">
+              <span class="t-fa">در این دوره با باکس مدل، واحدهای اندازه، Flexbox، Grid، متغیرهای CSS، شبه-عناصر، انیمیشن‌ها و نام‌گذاری BEM کار کردم.</span>
+              <span class="t-en">In this course I practiced the box model, sizing units, Flexbox, Grid, CSS variables, pseudo-elements, animations, and BEM.</span>
+              <span class="t-de">In diesem Kurs habe ich Box-Modell, Einheiten, Flexbox, Grid, CSS-Variablen, Pseudo-Elemente, Animationen und BEM geübt.</span>
+              <span class="t-ar">في هذه الدورة طبقت نموذج الصندوق والوحدات وFlexbox وGrid ومتغيرات CSS والعناصر الزائفة والحركات وBEM.</span>
+            </p>
+          </article>
+
+          <div class="stats">
+            <article class="stat-card">
+              <span class="stat-card__number">23+</span>
+              <span class="stat-card__label">
+                <span class="t-fa">درس CSS</span>
+                <span class="t-en">CSS Lessons</span>
+                <span class="t-de">CSS-Lektionen</span>
+                <span class="t-ar">دروس CSS</span>
+              </span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-card__number">5</span>
+              <span class="stat-card__label">
+                <span class="t-fa">تم رنگی</span>
+                <span class="t-en">Color Themes</span>
+                <span class="t-de">Farbthemen</span>
+                <span class="t-ar">سمات لونية</span>
+              </span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-card__number">4</span>
+              <span class="stat-card__label">
+                <span class="t-fa">زبان</span>
+                <span class="t-en">Languages</span>
+                <span class="t-de">Sprachen</span>
+                <span class="t-ar">لغات</span>
+              </span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- بخش مهارت‌ها -->
+      <section id="skills" class="section skills">
+        <h2 class="section__title">
+          <span class="t-fa">مهارت‌ها</span>
+          <span class="t-en">Skills</span>
+          <span class="t-de">Fähigkeiten</span>
+          <span class="t-ar">المهارات</span>
+        </h2>
+
+        <div class="skills__grid">
+          <article class="skill-card">
+            <h3 class="skill-card__title">
+              <span class="t-fa">لی‌آوت و واکنش‌گرایی</span>
+              <span class="t-en">Layout &amp; Responsive</span>
+              <span class="t-de">Layout &amp; Responsive</span>
+              <span class="t-ar">التخطيط والتجاوب</span>
+            </h3>
+            <p class="skill-card__desc">
+              <span class="t-fa">چیدمان دقیق با Grid، Flexbox، Position و Media Queries.</span>
+              <span class="t-en">Clean layouts with Grid, Flexbox, Position, and Media Queries.</span>
+              <span class="t-de">Saubere Layouts mit Grid, Flexbox, Position und Media Queries.</span>
+              <span class="t-ar">تخطيط دقيق عبر Grid وFlexbox وPosition وMedia Queries.</span>
+            </p>
+            <div class="progress">
+              <div class="progress__bar progress__bar--90"></div>
+            </div>
+            <ul class="skill-card__tags">
+              <li class="tag">Grid</li>
+              <li class="tag">Flexbox</li>
+              <li class="tag">Media Queries</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3 class="skill-card__title">
+              <span class="t-fa">حرکت و تعامل</span>
+              <span class="t-en">Motion &amp; Interaction</span>
+              <span class="t-de">Bewegung &amp; Interaktion</span>
+              <span class="t-ar">الحركة والتفاعل</span>
+            </h3>
+            <p class="skill-card__desc">
+              <span class="t-fa">افکت‌های روان با Transform، Transition و Keyframes.</span>
+              <span class="t-en">Smooth motion with Transform, Transition, and Keyframes.</span>
+              <span class="t-de">Sanfte Effekte mit Transform, Transition und Keyframes.</span>
+              <span class="t-ar">تأثيرات سلسة عبر Transform وTransition وKeyframes.</span>
+            </p>
+            <div class="progress">
+              <div class="progress__bar progress__bar--85"></div>
+            </div>
+            <ul class="skill-card__tags">
+              <li class="tag">Transform</li>
+              <li class="tag">Transition</li>
+              <li class="tag">@keyframes</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3 class="skill-card__title">
+              <span class="t-fa">معماری و متغیرها</span>
+              <span class="t-en">Architecture &amp; Variables</span>
+              <span class="t-de">Architektur &amp; Variablen</span>
+              <span class="t-ar">المعمارية والمتغيرات</span>
+            </h3>
+            <p class="skill-card__desc">
+              <span class="t-fa">کد منظم با Custom Properties، سلکتورهای مدرن و BEM.</span>
+              <span class="t-en">Organized code with Custom Properties, selectors, and BEM.</span>
+              <span class="t-de">Strukturierter Code mit Custom Properties, Selektoren und BEM.</span>
+              <span class="t-ar">كود منظم عبر Custom Properties والمحددات وتسمية BEM.</span>
+            </p>
+            <div class="progress">
+              <div class="progress__bar progress__bar--80"></div>
+            </div>
+            <ul class="skill-card__tags">
+              <li class="tag">BEM</li>
+              <li class="tag">:has()</li>
+              <li class="tag">Variables</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- بخش نمونه‌کارها -->
+      <section id="projects" class="section projects">
+        <h2 class="section__title">
+          <span class="t-fa">نمونه‌کارها</span>
+          <span class="t-en">Projects</span>
+          <span class="t-de">Projekte</span>
+          <span class="t-ar">الأعمال</span>
+        </h2>
+
+        <div class="projects__grid">
+          <article class="project-card">
+            <div class="project-card__media">
+              <img src="images/project-1.jpg" alt="Project 1" class="project-card__img">
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">
+                <span class="t-fa">کارت‌های محصول</span>
+                <span class="t-en">Product Cards</span>
+                <span class="t-de">Produktkarten</span>
+                <span class="t-ar">بطاقات المنتجات</span>
+              </h3>
+              <p class="project-card__desc">
+                <span class="t-fa">نمایش منظم کارت‌ها با Grid، گرادیانت و افکت هاور.</span>
+                <span class="t-en">Balanced cards with Grid, gradients, and hover effects.</span>
+                <span class="t-de">Ausgewogene Karten mit Grid, Verläufen und Hover-Effekten.</span>
+                <span class="t-ar">بطاقات متوازنة بـ Grid وتدرجات وتأثير تمرير.</span>
+              </p>
+              <a href="#contact" class="btn btn--small btn--primary">
+                <span class="t-fa">جزئیات</span>
+                <span class="t-en">Details</span>
+                <span class="t-de">Details</span>
+                <span class="t-ar">التفاصيل</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__media">
+              <img src="images/project-2.jpg" alt="Project 2" class="project-card__img">
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">
+                <span class="t-fa">سیستم چندتمه</span>
+                <span class="t-en">Multi-Theme UI</span>
+                <span class="t-de">Multi-Theme-UI</span>
+                <span class="t-ar">واجهة متعددة السمات</span>
+              </h3>
+              <p class="project-card__desc">
+                <span class="t-fa">تغییر رنگ کل صفحه به تاریک، روشن، بنفش، سرخ و بادنجانی.</span>
+                <span class="t-en">Switch full-page colors across dark, light, purple, crimson, and aubergine.</span>
+                <span class="t-de">Farbwechsel über Dunkel, Hell, Violett, Rot und Aubergine.</span>
+                <span class="t-ar">تبديل ألوان الصفحة بين الداكن والفاتح والبنفسجي والقرمزي والباذنجاني.</span>
+              </p>
+              <a href="#contact" class="btn btn--small btn--primary">
+                <span class="t-fa">جزئیات</span>
+                <span class="t-en">Details</span>
+                <span class="t-de">Details</span>
+                <span class="t-ar">التفاصيل</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__body">
+              <h3 class="project-card__title">
+                <span class="t-fa">منوی همبرگری CSS</span>
+                <span class="t-en">CSS Hamburger Menu</span>
+                <span class="t-de">CSS-Hamburger-Menü</span>
+                <span class="t-ar">قائمة همبرغر بـ CSS</span>
+              </h3>
+              <p class="project-card__desc">
+                <span class="t-fa">تبدیل خطوط منو به ضربدر و باز شدن منو با Transform و Keyframes.</span>
+                <span class="t-en">Lines morph into an X and open smoothly using Transform and Keyframes.</span>
+                <span class="t-de">Linien werden zum X und öffnen sich mit Transform und Keyframes.</span>
+                <span class="t-ar">تتحول الخطوط إلى X وتفتح بسلاسة عبر Transform وKeyframes.</span>
+              </p>
+              <a href="#contact" class="btn btn--small btn--outline">
+                <span class="t-fa">جزئیات</span>
+                <span class="t-en">Details</span>
+                <span class="t-de">Details</span>
+                <span class="t-ar">التفاصيل</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- بخش تماس -->
+      <section id="contact" class="section contact">
+        <h2 class="section__title">
+          <span class="t-fa">تماس با من</span>
+          <span class="t-en">Contact</span>
+          <span class="t-de">Kontakt</span>
+          <span class="t-ar">تواصل</span>
+        </h2>
+
+        <form class="contact-form" action="#" method="post">
+          <div class="contact-form__group">
+            <label for="name" class="contact-form__label">
+              <span class="t-fa">نام</span>
+              <span class="t-en">Name</span>
+              <span class="t-de">Name</span>
+              <span class="t-ar">الاسم</span>
+            </label>
+            <input type="text" id="name" name="name" class="contact-form__input" required>
+          </div>
+
+          <div class="contact-form__group">
+            <label for="email" class="contact-form__label">
+              <span class="t-fa">ایمیل</span>
+              <span class="t-en">Email</span>
+              <span class="t-de">E-Mail</span>
+              <span class="t-ar">البريد الإلكتروني</span>
+            </label>
+            <input type="email" id="email" name="email" class="contact-form__input" required>
+          </div>
+
+          <div class="contact-form__group contact-form__group--full">
+            <label for="message" class="contact-form__label">
+              <span class="t-fa">پیام</span>
+              <span class="t-en">Message</span>
+              <span class="t-de">Nachricht</span>
+              <span class="t-ar">الرسالة</span>
+            </label>
+            <textarea id="message" name="message" rows="4" class="contact-form__textarea" required></textarea>
+          </div>
+
+          <div class="contact-form__group--full">
+            <button type="submit" class="btn btn--primary">
+              <span class="t-fa">ارسال</span>
+              <span class="t-en">Send</span>
+              <span class="t-de">Senden</span>
+              <span class="t-ar">إرسال</span>
+            </button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <!-- فوتر -->
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p class="site-footer__copy">
+          <span class="t-fa">فقط با HTML5 و CSS3 خالص</span>
+          <span class="t-en">Pure HTML5 &amp; CSS3 only</span>
+          <span class="t-de">Nur reines HTML5 &amp; CSS3</span>
+          <span class="t-ar">HTML5 وCSS3 فقط</span>
+        </p>
+        <a href="#top" class="site-footer__link">
+          <span class="t-fa">بالا</span>
+          <span class="t-en">Top</span>
+          <span class="t-de">Oben</span>
+          <span class="t-ar">أعلى</span>
+        </a>
+      </div>
+    </footer>
+
+    <!-- دکمه ثابت بازگشت به بالا -->
+    <a href="#top" class="back-to-top" aria-label="Back to Top">↑</a>
+  </div>
+</body>
+</html>
