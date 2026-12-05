@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="پورتفولیوی شخصی با HTML5 معنایی و CSS3 خالص: سیستم ۵ تم، انیمیشن، Grid، Flexbox و معماری BEM.">
+  <title>پورتفولیوی شخصی | HTML &amp; Pure CSS</title>
+
+  <!-- فونت فارسی وزیرمتن + فونت لاتین Nunito برای متن‌های انگلیسی/کد -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <!-- کنترل‌گرهای تغییر تم تمام‌صفحه (فقط با CSS و سلکتور :has()) -->
+  <input type="radio" name="theme" id="theme-dark" class="theme-switcher__input theme-switcher__input--dark" checked>
+  <input type="radio" name="theme" id="theme-light" class="theme-switcher__input theme-switcher__input--light">
+  <input type="radio" name="theme" id="theme-purple" class="theme-switcher__input theme-switcher__input--purple">
+  <input type="radio" name="theme" id="theme-crimson" class="theme-switcher__input theme-switcher__input--crimson">
+  <input type="radio" name="theme" id="theme-aubergine" class="theme-switcher__input theme-switcher__input--aubergine">
+
+  <!-- هدر چسبنده و نوار ناوبری -->
+  <header class="site-header">
+    <div class="site-header__bar">
+      <a href="#top" class="brand" aria-label="بازگشت به ابتدای صفحه">
+        <span class="brand__badge">RF</span>
+        <span class="brand__name">پورتفولیو</span>
+      </a>
+
+      <!-- منوی ناوبری اصلی و همبرگری موبایل -->
+      <nav class="nav" aria-label="ناوبری اصلی">
+        <button type="button" class="nav__toggle" aria-label="باز کردن منو">
+          <span class="nav__hamburger"></span>
+        </button>
+
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#hero" class="nav__link nav__link--active">خانه</a></li>
+          <li class="nav__item"><a href="#about" class="nav__link">درباره من</a></li>
+          <li class="nav__item"><a href="#skills" class="nav__link">مهارت‌ها</a></li>
+          <li class="nav__item"><a href="#projects" class="nav__link">نمونه‌کارها</a></li>
+          <li class="nav__item"><a href="#contact" class="nav__link">تماس</a></li>
+        </ul>
+      </nav>
+
+      <!-- نوار انتخاب ۵ تم رنگی -->
+      <div class="theme-switcher" role="group" aria-label="انتخاب رنگ تم صفحه">
+        <label for="theme-dark" class="theme-switcher__dot theme-switcher__dot--dark" title="تم تاریک عمیق">
+          <span class="sr-only">تم تاریک عمیق</span>
+        </label>
+        <label for="theme-light" class="theme-switcher__dot theme-switcher__dot--light" title="تم روشن مینیمال">
+          <span class="sr-only">تم روشن مینیمال</span>
+        </label>
+        <label for="theme-purple" class="theme-switcher__dot theme-switcher__dot--purple" title="تم بنفش کهکشانی">
+          <span class="sr-only">تم بنفش کهکشانی</span>
+        </label>
+        <label for="theme-crimson" class="theme-switcher__dot theme-switcher__dot--crimson" title="تم سرخ یاقوتی">
+          <span class="sr-only">تم سرخ یاقوتی</span>
+        </label>
+        <label for="theme-aubergine" class="theme-switcher__dot theme-switcher__dot--aubergine" title="تم بادنجانی سلطنتی">
+          <span class="sr-only">تم بادنجانی سلطنتی</span>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <!-- بخش معرفی (Hero) -->
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="hero__content">
+        <span class="tag tag--accent">پروژه نهایی HTML &amp; CSS</span>
+        <h1 id="hero-title" class="hero__title">طراحی رابط‌های مدرن، دقیق و چشم‌نواز</h1>
+        <p class="hero__subtitle">
+          توسعه‌دهنده رابط کاربری و علاقه‌مند به معماری تمیز CSS، چیدمان‌های واکنش‌گرا، انیمیشن‌های روان و جزئیات بصری حساب‌شده.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">مشاهده نمونه‌کارها</a>
+          <a href="#contact" class="btn btn--outline btn--skew">ارتباط با من</a>
+        </div>
+      </div>
+
+      <figure class="hero__media">
+        <div class="avatar-frame">
+          <img src="images/avatar.jpg" alt="تصویر پروفایل طراح و توسعه‌دهنده وب" class="avatar-frame__img">
+        </div>
+        <figcaption class="hero__caption">آماده برای پروژه‌های خلاقانه و چالش‌های فنی</figcaption>
+      </figure>
+    </section>
+
+    <!-- بخش درباره من و آمار -->
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <h2 id="about-title" class="section__title">درباره من</h2>
+
+      <div class="about__grid">
+        <article class="about__bio">
+          <p class="about__text">
+            در این مسیر یادگیری، تمرکز اصلی من درک عمیق رفتار مرورگر، واحدهای مقیاس‌پذیر، باکس مدل، انتخابگرهای پیشرفته، Flexbox و Grid بوده است تا صفحات بدون شلوغی و با بیشترین نظم ساخته شوند.
+          </p>
+          <p class="about__text">
+            باور دارم زیبایی واقعی رابط کاربری در هماهنگی رنگ‌ها، تایپوگرافی خوانا، فاصله‌گذاری منطقی و واکنش‌های ظریف کاربر شکل می‌گیرد.
+          </p>
+        </article>
+
+        <div class="stats">
+          <article class="stat-card">
+            <span class="stat-card__number">23+</span>
+            <span class="stat-card__label">درس عملی تمرین‌شده</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-card__number">5</span>
+            <span class="stat-card__label">تم تمام‌صفحه با CSS</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-card__number">100%</span>
+            <span class="stat-card__label">بدون نیاز به JavaScript</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- بخش مهارت‌ها -->
+    <section id="skills" class="section skills" aria-labelledby="skills-title">
+      <h2 id="skills-title" class="section__title">مهارت‌ها و ابزارها</h2>
+
+      <div class="skills__grid">
+        <article class="skill-card">
+          <h3 class="skill-card__title">چیدمان و لی‌آوت</h3>
+          <p class="skill-card__desc">ساخت ساختارهای منظم و واکنش‌گرا با Grid، Flexbox، Position و Multi-column.</p>
+          <div class="progress">
+            <div class="progress__bar progress__bar--90"></div>
+          </div>
+          <ul class="skill-card__tags">
+            <li class="tag">CSS Grid</li>
+            <li class="tag">Flexbox</li>
+            <li class="tag">Responsive</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <h3 class="skill-card__title">انیمیشن و تعامل</h3>
+          <p class="skill-card__desc">ایجاد حرکات روان و تعاملی با Transform، Transition و Keyframes.</p>
+          <div class="progress">
+            <div class="progress__bar progress__bar--85"></div>
+          </div>
+          <ul class="skill-card__tags">
+            <li class="tag">@keyframes</li>
+            <li class="tag">Transform</li>
+            <li class="tag">Pseudo-classes</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <h3 class="skill-card__title">معماری و متغیرها</h3>
+          <p class="skill-card__desc">نگهداری آسان استایل‌ها با Custom Properties، سلکتورهای مدرن و نام‌گذاری BEM.</p>
+          <div class="progress">
+            <div class="progress__bar progress__bar--80"></div>
+          </div>
+          <ul class="skill-card__tags">
+            <li class="tag">BEM</li>
+            <li class="tag">:has()</li>
+            <li class="tag">Custom Props</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- بخش نمونه‌کارها -->
+    <section id="projects" class="section projects" aria-labelledby="projects-title">
+      <h2 id="projects-title" class="section__title">نمونه‌کارها</h2>
+
+      <div class="projects__grid">
+        <article class="project-card">
+          <div class="project-card__media">
+            <img src="images/project-1.jpg" alt="پیش‌نمایش پروژه فروشگاه آنلاین" class="project-card__img">
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">ویترین فروشگاه مدرن</h3>
+            <p class="project-card__desc">صفحه نمایش محصولات با کارت‌های متعادل، گرادیانت‌های ظریف و افکت هاور.</p>
+            <ol class="project-card__highlights">
+              <li>طراحی کارت با Grid و Gap دقیق</li>
+              <li>برچسب‌های کپسولی و دکمه‌های تعاملی</li>
+            </ol>
+            <div class="project-card__footer">
+              <a href="#contact" class="btn btn--small btn--primary">مشاهده جزئیات</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__media">
+            <img src="images/project-2.jpg" alt="پیش‌نمایش پروژه داشبورد رابط کاربری" class="project-card__img">
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">داشبورد چندتمه</h3>
+            <p class="project-card__desc">تغییر آنی رنگ‌بندی کل رابط کاربری با متغیرهای CSS و انتخابگرهای شرطی.</p>
+            <ol class="project-card__highlights">
+              <li>۵ پالت رنگی مجزا با انتقال نرم</li>
+              <li>کنتراست خوانا در حالت‌های مختلف</li>
+            </ol>
+            <div class="project-card__footer">
+              <a href="#contact" class="btn btn--small btn--primary">مشاهده جزئیات</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__body">
+            <h3 class="project-card__title">سیستم ناوبری واکنش‌گرا</h3>
+            <p class="project-card__desc">منوی چسبنده در دسکتاپ و منوی همبرگری متحرک در نمایشگرهای کوچک.</p>
+            <ol class="project-card__highlights">
+              <li>تبدیل خط‌ها به ضربدر با Transform</li>
+              <li>سازگار با فوکوس صفحه‌کلید</li>
+            </ol>
+            <div class="project-card__footer">
+              <a href="#contact" class="btn btn--small btn--outline">مشاهده جزئیات</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- بخش تماس -->
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="section__title">تماس با من</h2>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="contact-form__group">
+          <label for="name" class="contact-form__label">نام و نام خانوادگی</label>
+          <input type="text" id="name" name="name" class="contact-form__input" placeholder="نام خود را وارد کنید" required>
+        </div>
+
+        <div class="contact-form__group">
+          <label for="email" class="contact-form__label">ایمیل</label>
+          <input type="email" id="email" name="email" class="contact-form__input" placeholder="name@example.com" required>
+        </div>
+
+        <div class="contact-form__group contact-form__group--full">
+          <label for="message" class="contact-form__label">پیام شما</label>
+          <textarea id="message" name="message" rows="4" class="contact-form__textarea" placeholder="درباره پروژه یا همکاری خود بنویسید..." required></textarea>
+        </div>
+
+        <div class="contact-form__actions contact-form__group--full">
+          <button type="submit" class="btn btn--primary">ارسال پیام</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- فوتر -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__copy">ساخته‌شده با HTML5 و CSS3 خالص — تمام حقوق محفوظ است.</p>
+      <ul class="site-footer__links">
+        <li><a href="#hero" class="site-footer__link">معرفی</a></li>
+        <li><a href="#skills" class="site-footer__link">مهارت‌ها</a></li>
+        <li><a href="#projects" class="site-footer__link">نمونه‌کارها</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- دکمه ثابت بازگشت به بالا -->
+  <a href="#top" class="back-to-top" aria-label="بازگشت به بالای صفحه">↑</a>
+</body>
+</html>
